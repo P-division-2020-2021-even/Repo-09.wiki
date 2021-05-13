@@ -21,7 +21,7 @@ HOW TO MAKE A SIMPLE ROPE WINDING MACHINE
 
 {2}
 
-###EXISTING SOLUTIONS AND TYPES OF WINDING MACHINES
+## EXISTING SOLUTIONS AND TYPES OF WINDING MACHINES
 
 
 
@@ -38,7 +38,7 @@ HOW TO MAKE A SIMPLE ROPE WINDING MACHINE
 
 {3}
 
-##SOME IDEAS REGARDING SIMPLE DIY PROJECTS:
+## SOME IDEAS REGARDING SIMPLE DIY PROJECTS:
 
 [https://www.instructables.com/Coil-Winding-Machine/](https://www.instructables.com/Coil-Winding-Machine/)        
 
@@ -58,7 +58,7 @@ HOW TO MAKE A SIMPLE ROPE WINDING MACHINE
 
 {4}
 
-##SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
+## SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 
 
 * DC motor: A DC motor is defined as a class of electrical motors that convert direct current electrical energy into mechanical energy.
