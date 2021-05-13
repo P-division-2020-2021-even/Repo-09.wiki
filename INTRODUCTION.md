@@ -85,12 +85,45 @@ SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 
 
 {6}
+## In textiles
+Winders are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders, such as the Scottish liaghra, are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners.
+
+https://tse2.mm.bing.net/th?id=OIP.7DBb_BtxGjJu-B5f7VLl8QHaG3&pid=Api&P=0&w=180&h=168
+
+Winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on which the material is wound up. Often there are metal bars that travel through the center of the roll, and are shaped according to their intended purpose. A circular bar facilitates greater speed, while a square bar provides a greater potential for torque. Edge sensors are used to sense how full the center roll is. They are mounted on adjustable slides to accommodate many different widths, as the width increases as the center roll is filled. The sensitivity of the sensor depends on the required speed of operation.
+
+
+## coil winders
+
+In this project " AUTOMATIC COIL WINDING MACHINE" main objective is to bring out a machine which can implement the idea of automation in Transformer winding or any type of coil windings .Here in real time application let us consider Transformer Manufacturer were the winding is important criterion. A transformer changes (transforms) an alternating voltage from one value to another.
+
+
+It consists of two coils, called the primary and secondary winding, which are not connected electrically. The windings are either one on top of the other or are side by side on an iron, iron-dust or air core.
+
+A transformer works by electromagnetic induction: a.c. is supplied to the primary and produces a changing (alternating) voltage in the secondary. It is important that as much as possible of the magnetic field produced by the primary passes through the secondary.
+
+A practical arrangement designed to achieve this in an iron-cored transformer. In which the secondary is wound on top of the primary. You should also notice that the induced voltage in the secondary is always of opposite polarity to the primary voltage.
+
+Too large a current in a transformer causes magnetic saturation of the core i.e. the magnetization of the core is a maximum and it is no longer able to follow changes of magnetizing current. Particular care is required when there is a d.c. component.
+
+In block consists of keypad, Microcontroller, display, Stepper motor, Stepper driver circuit, coil winding machine. This demo works on the basis that the keypad provided is for entering the set values that is the number of windings can be given In case of transformer the primary winding & secondary winding can be entered .
+
+All the interfacing with Microcontroller is done through its I/O lines The Microcontroller used here is 89C51
+
+
+
+
+
 
 {7}
 
 SOME IDEAS AROUND THE WEB TO BUILD A WINDING MACHINE
 
+In textiles
+Winders are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders, such as the Scottish liaghra, are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners.
 
+Mechanized winders
+Winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on which the material is wound up. Often there are metal bars that travel through the center of the roll, and are shaped according to their intended purpose. A circular bar facilitates greater speed, while a square bar provides a greater potential for torque. Edge sensors are used to sense how full the center roll is. They are mounted on adjustable slides to accommodate many different widths, as the width increases as the center roll is filled. The sensitivity of the sensor depends on the required speed of operation.
 * In this type of audrino based winding machine we have used many components like NEMO-17 stepper motar,Custom PCB board,Assorted PCB wire female connectors and male pins and other complex components
 
 [https://interestingengineering.com/video/how-to-make-an-arduino-based-copper-wire-winding-machine](https://interestingengineering.com/video/how-to-make-an-arduino-based-copper-wire-winding-machine) 
