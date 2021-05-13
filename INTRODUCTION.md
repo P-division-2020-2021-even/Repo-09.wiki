@@ -85,7 +85,7 @@ SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 
 
 {6}
-## yarn winding machine
+## Thread winding machine
 Winders are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders, such as the Scottish liaghra, are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.7DBb_BtxGjJu-B5f7VLl8QHaG3&pid=Api&P=0&w=180&h=168)
@@ -95,7 +95,7 @@ Winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on 
 
 ## coil winders
 
-In this project " AUTOMATIC COIL WINDING MACHINE" main objective is to bring out a machine which can implement the idea of automation in Transformer winding or any type of coil windings .Here in real time application let us consider Transformer Manufacturer were the winding is important criterion. A transformer changes (transforms) an alternating voltage from one value to another.
+In this " AUTOMATIC COIL WINDING MACHINE" main objective is to bring out a machine which can implement the idea of automation in Transformer winding or any type of coil windings .Here in real time application let us consider Transformer Manufacturer were the winding is important criterion. A transformer changes (transforms) an alternating voltage from one value to another.
 
 
 It consists of two coils, called the primary and secondary winding, which are not connected electrically. The windings are either one on top of the other or are side by side on an iron, iron-dust or air core.
@@ -111,6 +111,13 @@ In block consists of keypad, Microcontroller, display, Stepper motor, Stepper dr
 All the interfacing with Microcontroller is done through its I/O lines The Microcontroller used here is 89C51
 
 
+## Yarn winding machine
+
+Yarn winders do the work of winding the yarn into a center-pull ball. They clamp onto the table surface and have a center spool that holds the yarn. You thread the yarn through one or more yarn guides that place the yarn in the right position to roll onto the spool. ... Secure the yarn winder onto the work surface.
+
+Ball winders can quickly transform hanks of yarn into a center pull ball of yarn that is easy to knit from and won't tangle. If you're winding a center-pull skein into a ball, you don't need to use a yarn swift. If your yarn comes in a hank, though, you need to use the ball winder with a swift.
+
+![](http://houseofmeggs.com/wp-content/uploads/2018/12/Yarn-Winder-Best-Review-1.jpg)
 
 
 
