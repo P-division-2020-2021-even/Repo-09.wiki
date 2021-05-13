@@ -1,5 +1,5 @@
 # **Introduction**
-## Automatic Rope Winding Machine
+## Automatic Winding Machine
 ###  Team 9
 
 |Sl.n0|Name|Reg.no|USN|
