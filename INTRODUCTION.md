@@ -85,10 +85,10 @@ SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 
 
 {6}
-## In textiles
+## yarn winding machine
 Winders are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders, such as the Scottish liaghra, are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners.
 
-https://tse2.mm.bing.net/th?id=OIP.7DBb_BtxGjJu-B5f7VLl8QHaG3&pid=Api&P=0&w=180&h=168
+![](https://tse2.mm.bing.net/th?id=OIP.7DBb_BtxGjJu-B5f7VLl8QHaG3&pid=Api&P=0&w=180&h=168)
 
 Winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on which the material is wound up. Often there are metal bars that travel through the center of the roll, and are shaped according to their intended purpose. A circular bar facilitates greater speed, while a square bar provides a greater potential for torque. Edge sensors are used to sense how full the center roll is. They are mounted on adjustable slides to accommodate many different widths, as the width increases as the center roll is filled. The sensitivity of the sensor depends on the required speed of operation.
 
