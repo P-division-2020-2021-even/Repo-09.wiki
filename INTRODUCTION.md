@@ -82,6 +82,10 @@ SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 |3|Arduino board| Arduino boards are able to read inputs - light on a sensor, a finger on a button, or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something online.|https://www.youtube.com/watch?v=iP-HMg1_u0I|
 |4|Bluetooth module Arduino|The Bluetooth module at the other end receives the data and sends it to Arduino through the TX pin of the Bluetooth module(RX pin of Arduino). The Code fed to Arduino checks the received data and compares it.If received data is 1 the LED turns on turns OFF when received data is 0.|https://howtomechatronics.com/tutorials/arduino/arduino-and-hc-05-bluetooth-module-tutorial/|
 
+
+
+{6}
+
 {7}
 
 SOME IDEAS AROUND THE WEB TO BUILD A WINDING MACHINE
