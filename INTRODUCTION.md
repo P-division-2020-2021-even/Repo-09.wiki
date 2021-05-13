@@ -1,4 +1,4 @@
-### # Winding machine 
+### Winding machine 
 
 To begin with, an automatic winding machine is a device that wraps wire, yarn, tape or ribbon-like materials onto a spool or drum. Such technology has been in use for hundreds of years, commonly by weavers using hand-operated machines.
 
@@ -121,7 +121,7 @@ Ball winders can quickly transform hanks of yarn into a center pull ball of yarn
 
 ![](http://houseofmeggs.com/wp-content/uploads/2018/12/Yarn-Winder-Best-Review-1.jpg)
 
-### types of IR sensors used
+### Types Of IR Sensors Used
 
 Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors:
 
