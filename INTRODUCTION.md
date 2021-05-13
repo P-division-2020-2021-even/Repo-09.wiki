@@ -121,7 +121,7 @@ Ball winders can quickly transform hanks of yarn into a center pull ball of yarn
 
 ![](http://houseofmeggs.com/wp-content/uploads/2018/12/Yarn-Winder-Best-Review-1.jpg)
 
-types of IR sensors used
+### types of IR sensors used
 
 Some winders have sensors built in to monitor the web (thread, wire, etc. that is being wound). There are three common types of sensors:
 
