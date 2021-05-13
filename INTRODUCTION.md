@@ -21,7 +21,7 @@ HOW TO MAKE A SIMPLE ROPE WINDING MACHINE
 
 {2}
 
-EXISTING SOLUTIONS AND TYPES OF WINDING MACHINES
+###EXISTING SOLUTIONS AND TYPES OF WINDING MACHINES
 
 
 
@@ -38,7 +38,7 @@ EXISTING SOLUTIONS AND TYPES OF WINDING MACHINES
 
 {3}
 
-SOME IDEAS REGARDING SIMPLE DIY PROJECTS:
+##SOME IDEAS REGARDING SIMPLE DIY PROJECTS:
 
 [https://www.instructables.com/Coil-Winding-Machine/](https://www.instructables.com/Coil-Winding-Machine/)        
 
@@ -58,7 +58,7 @@ SOME IDEAS REGARDING SIMPLE DIY PROJECTS:
 
 {4}
 
-SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
+##SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 
 
 * DC motor: A DC motor is defined as a class of electrical motors that convert direct current electrical energy into mechanical energy.
@@ -85,7 +85,7 @@ SOME BASIC COMPONENTS AND SUB-COMPONENTS FOR BUILDING A WINDING MACHINE
 
 
 {6}
-## Thread winding machine
+## Thread Winding Machine
 Winders are used heavily in textile manufacturing, especially in preparation to weaving where the yarn is wound onto a bobbin and then used in a shuttle. Ball winders, such as the Scottish liaghra, are another type of winder that wind the yarn up from skein form into balls. Ball winders are commonly used by knitters and occasionally spinners.
 
 ![](https://tse2.mm.bing.net/th?id=OIP.7DBb_BtxGjJu-B5f7VLl8QHaG3&pid=Api&P=0&w=180&h=168)
@@ -93,7 +93,7 @@ Winders are used heavily in textile manufacturing, especially in preparation to 
 Winders have a center roll (a bobbin, spool, reel, belt-winding shell, etc.) on which the material is wound up. Often there are metal bars that travel through the center of the roll, and are shaped according to their intended purpose. A circular bar facilitates greater speed, while a square bar provides a greater potential for torque. Edge sensors are used to sense how full the center roll is. They are mounted on adjustable slides to accommodate many different widths, as the width increases as the center roll is filled. The sensitivity of the sensor depends on the required speed of operation.
 
 
-## coil winders
+## Coil Winders
 
 In this " AUTOMATIC COIL WINDING MACHINE" main objective is to bring out a machine which can implement the idea of automation in Transformer winding or any type of coil windings .Here in real time application let us consider Transformer Manufacturer were the winding is important criterion. A transformer changes (transforms) an alternating voltage from one value to another.
 
@@ -110,8 +110,10 @@ In block consists of keypad, Microcontroller, display, Stepper motor, Stepper dr
 
 All the interfacing with Microcontroller is done through its I/O lines The Microcontroller used here is 89C51
 
+![](https://tse2.mm.bing.net/th?id=OIP.jPgRXuuh58PqueA1w41DqgHaF3&pid=Api&P=0&w=192&h=153)
 
-## Yarn winding machine
+
+## Yarn Winding Machine
 
 Yarn winders do the work of winding the yarn into a center-pull ball. They clamp onto the table surface and have a center spool that holds the yarn. You thread the yarn through one or more yarn guides that place the yarn in the right position to roll onto the spool. ... Secure the yarn winder onto the work surface.
 
