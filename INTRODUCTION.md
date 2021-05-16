@@ -179,7 +179,12 @@ A typical electric coil is cylindrical with copper wire wound around a solid fer
 
  TOTAL BUDGET OF OUR WORKING MACHINE
   
- Rs 4000 - Rs 4500
+ |Sl.no|Componets needed for winding machine|Cost|
+ |-----|------------------------------------|----|
+ |1|Arduino uno, Hall sensor, LCD display, Push buttons, Male to Female jumper wires,Male to Male jumper wires, potentiometer, Resistor, Dual shaft motor, Buzzer, Copper coil, Lipo batteries| Rs.1,300|
+|2|Someother basic things|Rs.500|
+
+ Therefore,Total budget of our automatic copper winding machine may be around Rs.2,000 to 2,500.
 
 
 
