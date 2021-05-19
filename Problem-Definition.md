@@ -15,7 +15,7 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
 |09|How should copper coil to be winded?|Copper coil should be uniformly winded| Function|
 |10|How should the machine get ended?|Machine should be ended automatically and at end it should cut copper wire| Function|
 |11|What should be the working time of machine?|Machine should continuously work for at least 2 hours| Constraint|
-|12|What other features are expected?|Machine should give beep after the job is done and it should hold the rod where coil get winded| Function|
+|12|What other features are expected?|Machine should give beep after the work is done| Function|
 |13|What type of material to be used for construction of machine?|Materials should be non-toxic and less weight| Constraint|
 
 ## 1.2 Basic Survey And Requirements 
@@ -64,7 +64,7 @@ Step 1: Prepare a list of design functions
 |-----|----------|
 |01|Winding the coil|
 |02|The Coil will be uniformly winded|
-|03|A beep will be given after the job is done|
+|03|A beep will be given after the work is done|
 |04|The wire will be automatically cut when the winding is over|
 
 ### Problem definition version 1.3 :-
