@@ -26,3 +26,27 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
 |03|cost|Machine should be built with minimum budget|
 |04|Type of copper to be used|We have to use thin copper wire for machine |
 |05|Material to be used|Materials used to build,must  be non toxic and light weight|
+
+
+
+## 1.3 Identifying Client's Objectives
+                     Table 3: Objectives Identified
+|Sl.no|Objectives|
+|-----|----------|
+|1|machine should be automatic|
+|2|machine will be having easy user interface|
+|3|machine will be portable|
+
+### Problem Definition version 1.1
+Design an automatic-copper winding machine which is user friendly and portable.
+
+
+## 1.5 Establish Functions
+                     Table 5: Identified Functions
+|Sl.no|Functions|
+|-----|---------|
+|1|winding the coil|
+|2|the Coil will be uniformly winded|
+|3|A beep will be given after the job is done|
+|4|The wire will be automatically cut when the winding is over|
+
