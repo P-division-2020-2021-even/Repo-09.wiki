@@ -39,7 +39,7 @@ Step 1: Prepare a list of design objectives
 |02|Machine will be having easy user interface|
 |03|Machine will be portable|
 
-### Problem Definition version 1.1:-
+### Problem Definition version 1.1 :-
 Design an automatic-copper winding machine which is user friendly and portable.
 
 ## 1.4 Identify constraints
