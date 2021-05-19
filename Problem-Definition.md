@@ -33,20 +33,35 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
                      Table 3: Objectives Identified
 |Sl.no|Objectives|
 |-----|----------|
-|1|machine should be automatic|
-|2|machine will be having easy user interface|
-|3|machine will be portable|
+|01|Machine should be automatic|
+|02|Machine will be having easy user interface|
+|03|Machine will be portable|
 
 ### Problem Definition version 1.1
 Design an automatic-copper winding machine which is user friendly and portable.
 
+## 1.4 Identify constraints
+Step 1: Prepare a list of design constraints
+      Table 4: Identified Constraints
+|Sl.no| Constraints|
+|-----|------------|
+|01|Machine should be less than 3kgs.|
+|02|Dimensions 1.5 ft X 1.5 ft X 1.5 ft|
+|03|Cost of the machine should be within Rs.3000|
+|04|Machine should wind copper coil of radius 1mm|
+|05|Machine should be built by non-toxic materials|
+|06|machine should atleast work continuously for 2 hours|
+
+## Problem definition version 1.2 :-
+Design an automatic-copper winding machine which is user friendly and portable. Machine should be less than 3kgs and dimensions of 1.5 ft X 1.5 ft X 1.5 ft. Budget to build it should not exceed Rs.3000, it should wind copper wire of radius 1mm. It should at least work for 2 hours continuously .
 
 ## 1.5 Establish Functions
+Step 1: Prepare a list of design functions
                      Table 5: Identified Functions
 |Sl.no|Functions|
 |-----|---------|
-|1|winding the coil|
-|2|the Coil will be uniformly winded|
-|3|A beep will be given after the job is done|
-|4|The wire will be automatically cut when the winding is over|
+|01|Winding the coil|
+|02|The Coil will be uniformly winded|
+|03|A beep will be given after the job is done|
+|04|The wire will be automatically cut when the winding is over|
 
