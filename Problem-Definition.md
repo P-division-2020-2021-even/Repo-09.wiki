@@ -12,4 +12,8 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
 |06|How much machine can cost?|Try to make it within Rs 3000|Constraint|
 |07|What should be the type copper coil thin or thick?|Copper coil should be thin|Objective|
 |08|What should be the radius of copper coil?|Radius of copper coil should be 1mm|Constraint|
-|09|How should copper to be winded?|
+|09|How should copper coil to be winded?|Copper coil should be uniformly winded|Function|
+|10|How should the machine get ended?|Machine should be ended automatically and at end it should cut copper wire|Function|
+|11|What should be the working time of machine?|Machine should continuously work for atleast 2 hours|Constraint|
+|12|What other features are expected?|Machine should give beep after the job is done and it should hold the rod where coil get winded|Function|
+|13|What type of material to be used for construction of machine?|Materials should be
