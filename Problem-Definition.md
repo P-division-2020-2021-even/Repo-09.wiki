@@ -17,3 +17,12 @@ An industry in Hubballi is looking for a miniaturized winding machine that can w
 |11|What should be the working time of machine?|Machine should continuously work for at least 2 hours| Constraint|
 |12|What other features are expected?|Machine should give beep after the job is done and it should hold the rod where coil get winded| Function|
 |13|What type of material to be used for construction of machine?|Materials should be non-toxic and less weight| Constraint|
+## Basic Survey And Requirements 
+            Table 2:Observation From a Literature Survey 
+|sl.no|Observation From Survey|Requirements |
+|-----|-----------------------|-------------|
+|01|Weight of machine |Weight of the machine should be less|
+|02|Working hours|It will be working roughly for two hours |
+|03|cost|Machine should be built with minimum budget|
+|04|Type of copper to be used|We have to use thin copper wire for machine |
+|05|Material to be used|Materials used to build,must  be non toxic and light weight|
