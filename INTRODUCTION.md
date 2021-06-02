@@ -189,3 +189,6 @@ A typical electric coil is cylindrical with copper wire wound around a solid fer
 
 
 
+
+
+
