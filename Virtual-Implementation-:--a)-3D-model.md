@@ -8,7 +8,7 @@
 
 [![holder](https://user-images.githubusercontent.com/83949083/123590140-e0092b00-d807-11eb-84df-06ec91a0b77d.jpg)](![holder](https://user-images.githubusercontent.com/83949083/123590140-e0092b00-d807-11eb-84df-06ec91a0b77d.jpg))
 
-## 3] Rotatory supportar
+## 3] Belt drive
 
 [![photo_2021-06-28_11-54-17](https://user-images.githubusercontent.com/83949083/123590090-ccf65b00-d807-11eb-9d3b-fba8391d55c7.jpg)](![photo_2021-06-28_11-54-17](https://user-images.githubusercontent.com/83949083/123590090-ccf65b00-d807-11eb-9d3b-fba8391d55c7.jpg)) 
 
@@ -22,7 +22,7 @@
 
 ## 6] Servo motor
 
-
+[![servo motor](https://user-images.githubusercontent.com/83949083/123592222-9110c500-d80a-11eb-8628-176debe70008.jpg)](![servo motor](https://user-images.githubusercontent.com/83949083/123592222-9110c500-d80a-11eb-8628-176debe70008.jpg))
 
 ## 7] Knob
 
