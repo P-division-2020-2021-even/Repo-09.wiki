@@ -22,7 +22,11 @@
 
 ## 6] Servo motor
 
-[![servo motor](https://user-images.githubusercontent.com/83949083/123590244-05963480-d808-11eb-9433-9f9976ec1cd3.jpg)](![servo motor](https://user-images.githubusercontent.com/83949083/123590244-05963480-d808-11eb-9433-9f9976ec1cd3.jpg))
+
+
+## 7] Knob
+
+[![knob](https://user-images.githubusercontent.com/83949083/123591779-0af47e80-d80a-11eb-9e48-e951f7c14edd.png)](![knob](https://user-images.githubusercontent.com/83949083/123591779-0af47e80-d80a-11eb-9e48-e951f7c14edd.png))
 
 ## 8] LCD display holder
 
